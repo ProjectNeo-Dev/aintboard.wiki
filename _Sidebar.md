@@ -1,2 +1,1 @@
-* [Gcash Upload](https://github.com/idiglove/aintboard/wiki/Feature:--Gcash-QR-code-upload)
-* [Buttons in Main pages](https://github.com/idiglove/aintboard/wiki/Feature:-Create-buttons-are-now-in-Review-and-Challenge-main-pages)
+* [July 2022 Features](https://github.com/idiglove/aintboard/wiki/July-2022-Features)
